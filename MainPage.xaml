@@ -1,0 +1,65 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="calc.MainPage"
+             BackgroundColor="Black">
+    <ScrollView>
+        <VerticalStackLayout Padding="30,0" Spacing="25">
+            <!-- Pantalla -->
+            <Label x:Name="Pantalla"
+                   Text="0"
+                   FontSize="40"
+                   TextColor="White"
+                   HorizontalTextAlignment="End"
+                   VerticalOptions="Start"
+                   BackgroundColor="Gray"
+                   HeightRequest="80"
+                   Margin="0,0,0,10"/>
+            <!-- Botones -->
+            <Grid RowSpacing="10" ColumnSpacing="10">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                </Grid.RowDefinitions>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+
+                <!-- Fila 1 -->
+                <Button Text="Limpiar" Grid.Row="0" Grid.Column="0" Clicked="BotonLimpiar" BackgroundColor="#FF9500" TextColor="White"/>
+                <Button Text="Borrar" Grid.Row="0" Grid.Column="1" Clicked="BotonBorrar" BackgroundColor="#FF9500" TextColor="White"/>
+                <Button Text="%" Grid.Row="0" Grid.Column="2" Clicked="BotonOperador" BackgroundColor="#FF9500" TextColor="White"/>
+                <Button Text="/" Grid.Row="0" Grid.Column="3" Clicked="BotonOperador" BackgroundColor="#FF9500" TextColor="White"/>
+
+                <!-- Fila 2 -->
+                <Button Text="7" Grid.Row="1" Grid.Column="0" Clicked="BotonNumero"/>
+                <Button Text="8" Grid.Row="1" Grid.Column="1" Clicked="BotonNumero"/>
+                <Button Text="9" Grid.Row="1" Grid.Column="2" Clicked="BotonNumero"/>
+                <Button Text="*" Grid.Row="1" Grid.Column="3" Clicked="BotonOperador" BackgroundColor="#FF9500" TextColor="White"/>
+
+                <!-- Fila 3 -->
+                <Button Text="4" Grid.Row="2" Grid.Column="0" Clicked="BotonNumero"/>
+                <Button Text="5" Grid.Row="2" Grid.Column="1" Clicked="BotonNumero"/>
+                <Button Text="6" Grid.Row="2" Grid.Column="2" Clicked="BotonNumero"/>
+                <Button Text="-" Grid.Row="2" Grid.Column="3" Clicked="BotonOperador" BackgroundColor="#FF9500" TextColor="White"/>
+
+                <!-- Fila 4 -->
+                <Button Text="1" Grid.Row="3" Grid.Column="0" Clicked="BotonNumero"/>
+                <Button Text="2" Grid.Row="3" Grid.Column="1" Clicked="BotonNumero"/>
+                <Button Text="3" Grid.Row="3" Grid.Column="2" Clicked="BotonNumero"/>
+                <Button Text="+" Grid.Row="3" Grid.Column="3" Clicked="BotonOperador" BackgroundColor="#FF9500" TextColor="White"/>
+
+                <!-- Fila 5 -->
+                <Button Text="0" Grid.Row="4" Grid.Column="0" Grid.ColumnSpan="2" Clicked="BotonNumero"/>
+                <Button Text="." Grid.Row="4" Grid.Column="2" Clicked="BotonPunto"/>
+                <Button Text="=" Grid.Row="4" Grid.Column="3" Clicked="BotonIgual" BackgroundColor="#FF9500" TextColor="White"/>
+            </Grid>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

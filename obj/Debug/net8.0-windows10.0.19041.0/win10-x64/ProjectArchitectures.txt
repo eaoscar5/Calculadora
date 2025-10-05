@@ -1,0 +1,1 @@
+C:\Users\Shiny\source\repos\calc\calc.csproj;x64
